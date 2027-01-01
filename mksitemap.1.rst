@@ -30,6 +30,8 @@
 .. role:: command(strong)
 .. role:: subcommand(strong)
 
+:lang: en
+
 ============
 mksitemap
 ============
