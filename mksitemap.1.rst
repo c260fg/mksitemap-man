@@ -59,12 +59,12 @@ with a website.
 Arguments
 ===========
 
-*input-directory*
+* *input-directory*
 
-   Input directory tree.
+  Input directory tree.
  
 
-*output-file*
+* *output-file*
 
   Output sitemap file.
   Default: 'sitemap.xml'.
@@ -72,7 +72,6 @@ Arguments
 
 Options
 =========
-
 
 -h, --help
 
