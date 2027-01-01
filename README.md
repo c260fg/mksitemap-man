@@ -24,36 +24,25 @@
 [comment]: <> (with this program.)
 [comment]: <> (If not, see <https://www.gnu.org/licenses/>.)
 
-# Ur manual
+# mksitemap manual
 
-<div
-   align="center">
-  <a
-     href="https://github.com/themartiancompany/ur">
-    <img
-       src="https://ur.data.humaninstrumentalityproject.org/ur-overlappin.png"
-       width="500"
-    />
-  </a>
-</div>
-
-[Ur](
-  https://ur.humaninstrumentalityproject.org)
+[`mksitemap`](
+  https://mksitemap.humaninstrumentalityproject.org)
 manuals.
 
 The manuals in HTML format are published on
-[`ur.man.humaninstrumentalityproject.org`](
-  https://ur.man.humaninstrumentalityproject.org).
+[`mksitemap.man.humaninstrumentalityproject.org`](
+  https://mksitemap.man.humaninstrumentalityproject.org).
 
 A mirror is on The Martian Company's
 Github on
-[`themartiancompany/ur-man`](
-  https://github.com/themartiancompany/ur-man).
+[`themartiancompany/mksitemap-man`](
+  https://github.com/themartiancompany/mksitemap-man).
 
 A mirror of the manuals in HTML format is on
 the repository's
 [Github pages](
-  https://themartiancompany.github.io/ur-man).
+  https://themartiancompany.github.io/mksitemap-man).
 
 ## Installation
 
