@@ -305,6 +305,8 @@ build-man-html-pandoc:
 	    -s \
 	      "$${PWD}/$${_file%.1.rst}.temp.html" \
 	    -V \
+	      title="$${_file%.1.rst}" \
+	    -V \
 	      maxwidth="80%" \
 	    -o \
 	      "$${PWD}/$${_file%.1.rst}.html" || \
