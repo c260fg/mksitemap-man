@@ -71,20 +71,17 @@ Options
 =========
 
 
--h
---help
+-h, --help
 
   Displays help message.
 
 
--c
---color
+-c, --color
 
   Enable color output.
 
 
--v
---verbose
+-v, --verbose
 
   Enable verbose output
 
